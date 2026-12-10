@@ -29,11 +29,14 @@ The AI feedback at the end pointed out one weakness: my reports lacked structure
 
 All four classifications were marked **Correct** by the platform.
 
-![True positives table](images/true-positives.png)
+True positives table<img width="847" height="216" alt="true-positives" src="https://github.com/user-attachments/assets/a2364a17-533c-43ea-a6e9-43c4a77600b5" />
 
-![False positives table](images/false-positives.png)
 
-![Score and identification rates](images/identification-rates.png)
+False positives table<img width="895" height="242" alt="false-positives" src="https://github.com/user-attachments/assets/5f3c2820-65f5-4c9a-8f1f-86ac2b15d662" />
+
+
+Score and identification rates<img width="860" height="388" alt="Identification_rates" src="https://github.com/user-attachments/assets/8f045523-15c6-4856-bda0-5e92bfd630ab" />
+
 
 ---
 
@@ -49,7 +52,8 @@ All four classifications were marked **Correct** by the platform.
 
 The platform's AI analysis said my reports showed good effort in spotting suspicious indicators, but I left the structured fields blank in all three reports. It also said I should clearly name the affected entities and give recommended remediation actions.
 
-![AI overall analysis](images/overall-analysis.png)
+AI overall analysis<img width="825" height="146" alt="overall-analysis" src="https://github.com/user-attachments/assets/152eea68-0a2c-44ea-aacc-d184a1dd34f3" />
+
 
 My analysis was correct. My communication was incomplete. In a real SOC, a report that the team cannot act on has failed, even if the investigation was right.
 
